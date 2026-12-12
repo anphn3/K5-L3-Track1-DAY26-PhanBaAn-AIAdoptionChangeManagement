@@ -1,5 +1,19 @@
 # K5 · L3 · Track 1 · Day26 · AI Adoption & Change Management
 
+## Hồ sơ bài nộp của nhóm
+
+- **Nhóm / Học viên:** PhanBaAn — Phan Bá An (`2A202603375`, làm cá nhân, 1 thành viên)
+- **Tình huống phân tích:** Trợ lý AI đặt vé Zalo (`App v2`) hỗ trợ Tổng đài viên trực Zalo của Nhà xe Đồng Hành trên 3 workflow (`W1`, `W2`, `W3`)
+- **Quyết định hiện tại:** **Sửa** *(đề xuất có điều kiện — chưa mở rộng toàn tuyến; bổ sung kiểm soát cứng + đo baseline online 30 ngày trong pilot khoanh vùng tuyến Hà Nội ↔ Đà Nẵng)*
+
+| Tài liệu nộp | Đường dẫn | Tóm tắt |
+|---|---|---|
+| Danh sách thành viên & đóng góp | [`TEAM.md`](TEAM.md) | Thông tin nhóm trưởng/thành viên duy nhất Phan Bá An (`2A202603375`) và mục `INDIVIDUAL` |
+| Dashboard Hành Động v2 | [`report/dashboard-v2.md`](report/dashboard-v2.md) | Khóa phạm vi (`W1`–`W3`), quét 5 vùng, nguyên nhân gốc `A1`–`A2` kèm bằng chứng, khung phân tích, AS-IS/TO-BE, kiểm soát 3 thời điểm, lộ trình 30–60–90, Khối A–B (`M1`–`M5`) và luật quyết định |
+| Memo quyết định ngắn | [`report/decision-memo.md`](report/decision-memo.md) | Quyết định `Sửa` (có điều kiện), tóm tắt bằng chứng, can thiệp chính, bước tiếp theo có owner/hạn và công khai sử dụng AI |
+
+---
+
 **Bài nhóm · 120 phút · mỗi nhóm nộp đúng một repo chung.** Nhóm trưởng fork repo đề bài và nộp link fork của nhóm. Thành viên không tạo repo nộp riêng. Tệp [TEAM.md](TEAM.md) ở thư mục gốc là bắt buộc và phải có đầy đủ danh sách thành viên.
 
 ## Bài tập
